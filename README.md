@@ -22,7 +22,7 @@ Alongside my professional work, I design digital products that address real oper
 
 ## Digital Product Development
 
-### [AVIDplus](https://avidplus.ir) — Founder & Product Designer
+### [AVIDplus](projects/avidplus.md) — Founder & Product Designer · [Website](https://avidplus.ir)
 
 A digital platform for HSE and Occupational Health management. I lead the product concept, system structure, workflow design, and definition of functional requirements, translating practical workplace needs into digital features. I also use AI-assisted development tools in building and refining the product.
 
