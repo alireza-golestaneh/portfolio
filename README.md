@@ -24,7 +24,7 @@ Alongside my professional work, I design digital products that address real oper
 
 ### [AVIDplus](projects/avidplus.md) — Founder & Product Designer · [Website](https://avidplus.ir)
 
-A digital platform for HSE and Occupational Health management. I lead the product concept, system structure, workflow design, and definition of functional requirements, translating practical workplace needs into digital features. I also use AI-assisted development tools in building and refining the product.
+An early-stage HSE and Occupational Health product prototype, still under development. I lead the product concept, system structure, and workflow design, using AI-assisted tools to explore and refine the solution.
 
 ### Additional Applications
 
