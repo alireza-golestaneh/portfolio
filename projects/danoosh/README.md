@@ -2,7 +2,7 @@
 
 **An English vocabulary learning application for Persian-speaking learners**
 
-[Portfolio home](../../README.md) · [Projects index](../README.md)
+[Portfolio home](../../README.md) · [Projects index](../README.md) · [GitHub Release v1.8](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
 
 ## Overview
 
@@ -72,14 +72,16 @@ The supplied version 1.8 release notes describe these changes:
 
 ## Release information
 
-- **Latest supplied version:** 1.8
+- **Latest release:** 1.8
+- **Release channel:** Standard release (not marked as a pre-release)
 - **Platform:** Android
 - **Package format:** APK
-- **APK filename:** `Danoosh-V1.8.apk`
+- **Release asset:** `Danoosh-V1.8.apk`
 
-Only version 1.8 was selected from the supplied ZIP archive. The older 1.7 APK, logos, and other archive files are not part of this portfolio project. The version 1.8 binary has not yet been published in this repository; it should be attached to a GitHub Release or uploaded as a repository file before a public download link is shown here.
+[View release notes and download Danoosh v1.8](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
+
+Only version 1.8 was selected from the supplied ZIP archive. The older 1.7 APK, logos, and other archive files are not part of this portfolio project.
 
 ## Product design contribution
 
 Danoosh is included as a digital learning product developed with AI-assisted tools. This description focuses on the application’s documented learner-facing features and does not claim professional software-engineering credentials or direct authorship of every code component.
-
