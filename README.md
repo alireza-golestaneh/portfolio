@@ -28,14 +28,14 @@ An early-stage HSE and Occupational Health product prototype, still under develo
 
 ### Selected Applications
 
-- [Taski](projects/taski/README.md) — Android application · Version 1.1.5.
-- [Danoosh](projects/danoosh/README.md) — Android application · Version 1.8.
+- [Taski — IELTS Writing Trainer](projects/taski/README.md) · Android · Version 1.1.5. An IELTS writing-learning app with Task 1 chart practice, Task 2 essay practice, vocabulary activities, grammar exercises, and spaced review.
+- [Danoosh — English Vocabulary Learning](projects/danoosh/README.md) · Android · Version 1.8. An English vocabulary app for Persian-speaking learners, featuring three learning levels, pronunciation, dictation, Leitner review, a personal notebook, and PDF export.
+
+See the [selected digital projects](projects/README.md) index for details.
 
 Designed four additional applications with AI-assisted development tools:
 - Two English-learning applications.
 - Two HSE-focused applications designed around practical needs in industrial workplaces.
-
-See the [selected digital projects](projects/README.md) index for project documentation.
 
 ## Professional Experience
 
