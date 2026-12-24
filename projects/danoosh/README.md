@@ -78,7 +78,7 @@ The supplied version 1.8 release notes describe these changes:
 - **Package format:** APK
 - **Release asset:** `Danoosh-V1.8.apk`
 
-[View release notes and download Danoosh v1.8](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
+[Download Danoosh v1.8 APK](https://github.com/alireza-golestaneh/portfolio/releases/download/danoosh-v1.8/Danoosh-V1.8.apk) · [View release notes](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
 
 Only version 1.8 was selected from the supplied ZIP archive. The older 1.7 APK, logos, and other archive files are not part of this portfolio project.
 
