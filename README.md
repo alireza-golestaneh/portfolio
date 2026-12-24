@@ -26,11 +26,16 @@ Alongside my professional work, I design digital products that address real oper
 
 An early-stage HSE and Occupational Health product prototype, still under development. I lead the product concept, system structure, and workflow design, using AI-assisted tools to explore and refine the solution.
 
-### Additional Applications
+### Selected Applications
+
+- [Taski](projects/taski/README.md) — Android application · Version 1.1.5.
+- [Danoosh](projects/danoosh/README.md) — Android application · Version 1.8.
 
 Designed four additional applications with AI-assisted development tools:
 - Two English-learning applications.
 - Two HSE-focused applications designed around practical needs in industrial workplaces.
+
+See the [selected digital projects](projects/README.md) index for project documentation.
 
 ## Professional Experience
 
