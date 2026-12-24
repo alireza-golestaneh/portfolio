@@ -28,8 +28,8 @@ An early-stage HSE and Occupational Health product prototype, still under develo
 
 ### Selected Applications
 
-- [Taski — IELTS Writing Trainer](projects/taski/README.md) · Android · Version 1.1.5. An IELTS writing-learning app with Task 1 chart practice, Task 2 essay practice, vocabulary activities, grammar exercises, and spaced review.
-- [Danoosh — English Vocabulary Learning](projects/danoosh/README.md) · Android · Version 1.8. An English vocabulary app for Persian-speaking learners, featuring three learning levels, pronunciation, dictation, Leitner review, a personal notebook, and PDF export.
+- [Taski — IELTS Writing Trainer](projects/taski/README.md) · Android · Version 1.1.5. An IELTS writing-learning app with Task 1 chart practice, Task 2 essay practice, vocabulary activities, grammar exercises, and spaced review. [Download APK](https://github.com/alireza-golestaneh/portfolio/releases/download/taski-v1.1.5/Taski-v1.1.5.1.apk).
+- [Danoosh — English Vocabulary Learning](projects/danoosh/README.md) · Android · Version 1.8. An English vocabulary app for Persian-speaking learners, featuring three learning levels, pronunciation, dictation, Leitner review, a personal notebook, and PDF export. [Download APK](https://github.com/alireza-golestaneh/portfolio/releases/download/danoosh-v1.8/Danoosh-V1.8.apk).
 
 See the [selected digital projects](projects/README.md) index for details.
 
