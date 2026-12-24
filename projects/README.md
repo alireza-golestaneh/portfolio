@@ -8,12 +8,12 @@ This directory contains selected digital products and application projects desig
 An early-stage HSE and Occupational Health product prototype focused on organizing workplace safety and occupational health workflows.
 
 ### [Taski](taski/README.md) — IELTS Writing Trainer
-An Android learning application for IELTS Writing Task 1 and Task 2, with guided chart and essay practice, vocabulary activities, grammar exercises, review tools, and learner progress tracking. **Supplied version: 1.1.5.**
+An Android learning application for IELTS Writing Task 1 and Task 2, with guided chart and essay practice, vocabulary activities, grammar exercises, review tools, and learner progress tracking. **Version: 1.1.5 · Pre-release.**
+
+[Release notes and APK download](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
 
 ### [Danoosh](danoosh/README.md) — English Vocabulary Learning
-An Android vocabulary-learning application for Persian-speaking learners, with Basic, Intermediate, and Advanced books, pronunciation, dictation, Leitner review, a personal notebook, notes, and PDF export. **Supplied version: 1.8.**
+An Android vocabulary-learning application for Persian-speaking learners, with Basic, Intermediate, and Advanced books, pronunciation, dictation, Leitner review, a personal notebook, notes, and PDF export. **Version: 1.8 · Standard release.**
 
-## Release downloads
-
-The APK binaries for Taski 1.1.5 and Danoosh 1.8 have been supplied for this portfolio, but have not yet been uploaded as GitHub release assets. Download links will be added after the binaries are published.
+[Release notes and APK download](https://github.com/alireza-golestaneh/portfolio/releases/tag/danoosh-v1.8)
 
