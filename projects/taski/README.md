@@ -2,7 +2,7 @@
 
 **An Android learning application for IELTS Writing Task 1 and Task 2**
 
-[Portfolio home](../../README.md) · [Projects index](../README.md)
+[Portfolio home](../../README.md) · [Projects index](../README.md) · [GitHub Release v1.1.5](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
 
 ## Overview
 
@@ -61,14 +61,14 @@ The application identifies its learning material as being based on **MATIN WRITI
 
 ## Release information
 
-- **Latest supplied version:** 1.1.5
+- **Latest release:** 1.1.5
+- **Release channel:** Pre-release
 - **Platform:** Android
 - **Package format:** APK
-- **APK filename:** `Taski-v1.1.5.apk`
+- **Release asset:** `Taski-v1.1.5.1.apk`
 
-The APK for version 1.1.5 has been provided for this portfolio. The binary download has not yet been published in this repository; it should be attached to a GitHub Release or uploaded as a repository file before a public download link is shown here.
+[View release notes and download Taski v1.1.5](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
 
 ## Product design contribution
 
 Taski is included as a digital learning product designed with AI-assisted development tools. This portfolio describes its learner-facing purpose and features; it does not claim that Alireza Golestaneh is a professional software engineer or sole implementer of every technical component.
-
