@@ -67,7 +67,7 @@ The application identifies its learning material as being based on **MATIN WRITI
 - **Package format:** APK
 - **Release asset:** `Taski-v1.1.5.1.apk`
 
-[View release notes and download Taski v1.1.5](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
+[Download Taski v1.1.5 APK](https://github.com/alireza-golestaneh/portfolio/releases/download/taski-v1.1.5/Taski-v1.1.5.1.apk) · [View release notes](https://github.com/alireza-golestaneh/portfolio/releases/tag/taski-v1.1.5)
 
 ## Product design contribution
 
