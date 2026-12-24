@@ -1,90 +1,94 @@
 # AVIDplus
 
-**Smarter. More Accurate. More Professional.**
+**An Early-Stage HSE & Occupational Health Product Prototype**
 
 [Website](https://avidplus.ir) · [Portfolio home](../README.md)
 
-AVIDplus is a digital HSE and Occupational Health management platform designed to bring essential workplace safety and health processes into one organized workspace. Its product direction is focused especially on the practical needs of small and medium-sized factories and production businesses.
+AVIDplus is an early-stage digital product concept for HSE and Occupational Health management. It is currently at the prototype stage and still requires significant design, engineering, testing, and refinement before it could be considered a complete or production-ready platform.
 
-The platform is being developed around a simple idea: HSE should be part of everyday operations—not a collection of disconnected forms, files, and follow-up messages.
+The idea is to help small and medium-sized factories organize workplace safety and occupational health activities in a more connected way. AVIDplus is being shaped around a practical principle: HSE should be part of everyday operations—not a collection of disconnected forms, files, and follow-up messages.
+
+> **Current status:** Prototype / early development. The sections below describe the product vision and intended scope; they should not be read as a claim that all features are already implemented or available to users.
 
 ## The Problem
 
-In industrial workplaces, safety and occupational health activities can become fragmented across paper forms, spreadsheets, separate files, and informal communication. This makes it harder to maintain consistent records, follow up on identified risks, and give managers a clear view of preventive activities.
+In industrial workplaces, safety and occupational health activities can become fragmented across paper forms, spreadsheets, separate files, and informal communication. This can make it harder to maintain consistent records, follow up on identified risks, and give managers a clear view of preventive activities.
 
-AVIDplus is designed to connect these activities through structured workflows, role-based access, and centralized records.
+AVIDplus aims to explore how a connected digital workspace could help address these challenges.
 
 ## Intended Users
 
-The product is designed around the different people involved in workplace HSE and occupational health:
+The product concept is being designed around the different people involved in workplace HSE and occupational health:
 
 - **HSE and Occupational Health Professionals:** organize records, plan activities, document findings, and follow up on preventive actions.
 - **Inspectors:** record workplace observations and inspection results.
 - **Managers:** access relevant operational information and monitor follow-up.
 - **Workers:** interact with appropriate workplace information and processes.
 
-## Product Areas
+These are intended user groups; the workflows and access model are still subject to development and validation.
 
-The platform's product structure includes the following areas. Individual capabilities are being refined as development progresses.
+## Planned Product Scope
+
+The following areas describe the intended direction of AVIDplus. They are product-design goals, not a representation of completed functionality.
 
 ### HSE Management
 
-A structured workspace for workplace safety activities, including risk assessment, inspections, hazard and finding records, preventive follow-up, and HSE documentation.
+A proposed workspace for workplace safety activities, including risk assessment, inspections, hazard and finding records, preventive follow-up, and HSE documentation.
 
 ### Occupational Health
 
-Tools and workflows intended to support occupational health activities, health-related follow-up, employee training, and workplace health promotion.
+Planned workflows to support occupational health activities, health-related follow-up, employee training, and workplace health promotion.
 
 ### Organization & Workplace Structure
 
-A way to organize companies, factories, workplaces, and user roles so that information can be associated with the relevant organization and operational context.
+A proposed structure for organizing companies, factories, workplaces, and user roles so that information can be associated with the relevant organization and operational context.
 
 ### Records & Digital Archive
 
-Centralized storage and organization of workplace documents and records, helping teams maintain a more accessible history of HSE activities.
+A planned approach to organizing workplace documents and records in one accessible place.
 
-### Hamoon — Internal Communication
+### Hamoon — Communication Concept
 
-An internal messaging component intended to support communication and coordination among platform users.
+An internal communication component envisioned to support coordination among platform users.
 
-### Aris — AI Assistant
+### Aris — AI Assistant Concept
 
-An AI assistant concept intended to make information and selected work processes easier to access. It is designed to support HSE professionals—not replace their expertise, accountability, or professional judgment.
+An AI assistant concept intended to make selected information and work processes easier to access. The goal is to support HSE professionals—not replace their expertise, accountability, or professional judgment.
 
 ## My Role
 
 **Founder & Product Designer**
 
-I initiated AVIDplus based on my experience working with HSE and occupational health processes in industrial and production environments. My role is to connect practical workplace requirements with product design and development.
+I initiated AVIDplus based on my experience with HSE and occupational health processes in industrial and production environments. My role is to connect practical workplace requirements with product design and early-stage development.
 
 My responsibilities include:
 
 - Defining the product vision, scope, and priorities.
 - Translating HSE and occupational health needs into product requirements.
-- Designing user roles, workflows, and the overall system structure.
-- Identifying practical processes that can be improved through digital tools.
-- Using AI-assisted development tools to prototype, build, and refine product features.
+- Designing proposed user roles, workflows, and system structure.
+- Identifying practical processes that may benefit from digital tools.
+- Using AI-assisted development tools to explore ideas, create prototypes, and refine the product concept.
 
-My contribution is primarily focused on domain knowledge, product logic, workflow design, and translating real operational problems into usable digital solutions.
+My contribution is primarily focused on domain knowledge, product logic, workflow design, and translating real operational problems into a digital product direction.
 
 ## Design Principles
 
-- **Practical before complex:** prioritize workflows that are useful in day-to-day factory operations.
-- **Role-aware:** give each user access to the information and tasks relevant to their responsibilities.
+- **Practical before complex:** prioritize workflows that could be useful in day-to-day factory operations.
+- **Role-aware:** consider the information and tasks relevant to each user's responsibilities.
 - **Prevention-oriented:** make it easier to document risks, assign follow-up, and track preventive work.
-- **Connected records:** reduce fragmentation by keeping related workplace information in an organized system.
-- **Human-led AI:** use AI as an assistive capability while keeping professional decisions with qualified people.
+- **Connected records:** reduce fragmentation by organizing related workplace information.
+- **Human-led AI:** treat AI as an assistive capability while keeping professional decisions with qualified people.
 
-## Product Status
+## Current Development Stage
 
-AVIDplus is an evolving digital product. Its modules and workflows are being refined through product design and development.
+AVIDplus is a work in progress. The current prototype is an early step toward testing the product concept and its workflows. Considerable work remains before the product can be described as complete, fully functional, or production-ready.
 
-No user, performance, or workplace-outcome figures are presented here because verified outcome data has not yet been published.
+No user counts, performance results, or workplace-outcome figures are claimed.
 
-## Visit AVIDplus
+## Visit the Project Website
 
-Explore the product website: **[avidplus.ir](https://avidplus.ir)**
+[avidplus.ir](https://avidplus.ir)
 
 ---
 
-*AVIDplus reflects my interest in applying digital product design and artificial intelligence to practical challenges in occupational health and safety.*
+*AVIDplus is an independent product initiative exploring how digital product design and applied AI could address practical challenges in occupational health and safety.*
